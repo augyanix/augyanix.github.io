@@ -13,6 +13,7 @@ Personal site of **Maadhava Rao** (Augyanix): profile, projects, and free hands-
 | Day 14 · Which AI Agent for Which Job | `/playbook/agents/` | Self-contained page; DM page for the Day 14 keyword AGENT. Facts checked on vendor pages Nov 2026: re-check when a vendor renames a product |
 | Day 16 · RAG Complete Guide | `/playbook/rag/` | Self-contained page; DM page for the Day 16 keyword RAG. Built from IBM, AWS, Google Cloud, Microsoft, NVIDIA, Anthropic and the 2020 RAG paper (checked 24 Nov 2026; references at the bottom of the page) |
 | Day 20 · Which Local AI Model Fits Your Laptop? | `/playbook/local-ai/` | Self-contained page; DM page for the Day 20 keyword LOCAL. Model sizes = Ollama default (Q4_K_M) from ollama.com/library tags pages, cross-checked on Hugging Face (checked 2 Dec 2026): re-check sizes when models update |
+| Day 23 · AI Beginner Roadmap: 5 Skills, Python + SQL | `/playbook/python-roadmap/` | Self-contained page; DM page for the Day 23 keyword PYTHON. Matches the creator's final script (five skills countdown, expense tracker, test checklist). TIOBE Nov 2026 numbers and all links checked 5 Dec 2026 |
 | AI Topics Summary (Day 1 to Day 12) | `/resources/ten-ai-topics/` | Every series topic in day order + "last 3 reels" summary (`#last-3`); DM page for the podcast special and the Day 12 comment DM. Add each new day here |
 | Not found | `404.html` | GitHub Pages serves it for unknown paths |
 
